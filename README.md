@@ -1,5 +1,5 @@
 <h1 align="center">Hi , I'm rohit</h1>
-<h3 align="center">A Full Stack Developer building end-to-end web applications</h3>
+<h3 align="center"> Building end-to-end web applications</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=440&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+PostgreSQL;Always+learning+something+new" alt="Typing SVG" />
@@ -16,7 +16,7 @@
 
 - 🔭 Currently working on **CampusHub project**
 - 🌱 Currently learning **Gen AI **
-- 💬 Ask me about **React, Node.js, REST APIs, SQL & NoSQL databases**
+- 💬 Ask me about **React, Html, CSS, JavaScript,  Node.js, REST APIs & SQL**
 - 📫 Reach me at **p.rohit.kr.singh@gmail.com**
 
 
